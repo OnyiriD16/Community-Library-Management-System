@@ -14,8 +14,11 @@ A Java command-line application for managing a small community library. This pro
 
 The application uses Java classes for books, members, and loans, with in-memory lists to store data during a session. It seeds example records at startup; records are not saved between runs.
 
-## Source
+## Run
 
-`Community Library Management System.java`
+Compile and run with a Java Development Kit:
 
-> Before compiling, rename the source file to `Main.java` to match its public Java class name.
+```bash
+javac Main.java
+java Main
+```
